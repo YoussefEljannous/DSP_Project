@@ -1,5 +1,12 @@
 # DSP Analyzer
 
+**Supervisor:** Prof. Naoufal Raissouni
+
+**Group members:**
+- Hamza El Kharaz
+- Mohamed El Ouafrassi
+- Youssef El Jannous
+
 A small local tool for digital signal processing:
 
 - Unilateral spectrum (with Excel export)
